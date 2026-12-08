@@ -1,14 +1,141 @@
-
- <!DOCTYPE html>
+<!doctype html>
 <html lang="bg">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aviator Workwear Bulgaria</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Разгледайте подбрани модели Aviator Workwear: сигнално облекло, работни панталони, защитни обувки и медицински комплекти.">
+  <link rel="canonical" href="https://aviatorworkwear.bg/">
+  <meta name="theme-color" content="#171c1b">
+  <title>Aviator Workwear България | Работно облекло и обувки</title>
+  <style>
+    :root{color-scheme:light;--ink:#171c1b;--muted:#4e5652;--paper:#f4f3ec;--white:#fff;--line:#dbded6;--accent:#eeff62;--max:1260px;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;scroll-padding-top:1rem}
+    *,*::before,*::after{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);line-height:1.55}
+    a{color:inherit} img{max-width:100%;display:block} a:focus-visible{outline:3px solid #3475ff;outline-offset:4px}
+    h1,h2,h3,p{margin:0} .wrap{width:min(calc(100% - 3rem),var(--max));margin-inline:auto}
+    .skip{position:absolute;left:1rem;top:1rem;z-index:2;background:var(--accent);color:var(--ink);padding:.6rem 1rem;transform:translateY(-200%)} .skip:focus{transform:none}
+    .site-head{background:var(--ink);color:var(--white);border-bottom:1px solid #454c48}
+    .head-inner{min-height:4.7rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    .brand{display:inline-flex;align-items:center;gap:.7rem;text-decoration:none;font-weight:900;letter-spacing:.065em;line-height:1.05}
+    .brand-mark{display:grid;place-items:center;background:var(--accent);color:var(--ink);width:2.1rem;height:2.1rem;font-weight:950;font-style:italic;letter-spacing:0}
+    .brand small{display:block;color:#cad0c8;font-size:.61rem;letter-spacing:.17em;margin-top:.3rem}
+    .head-nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:clamp(.65rem,3vw,2rem);font-size:.9rem;font-weight:700} .head-nav a{text-decoration:none} .head-nav a:hover{text-decoration:underline}
+    .hero{background:var(--ink);color:var(--white)}
+    .hero-inner{display:grid;grid-template-columns:1.02fr .98fr;align-items:stretch;min-height:32rem}
+    .hero-copy{align-self:center;padding:clamp(2rem,7vw,6rem) clamp(1.3rem,5vw,5rem) clamp(2.5rem,7vw,6rem) 0}
+    .hero h1{font-size:clamp(2.5rem,5.75vw,5.7rem);font-weight:900;line-height:.98;letter-spacing:-.063em;max-width:10ch;text-wrap:balance}
+    .hero p{margin:1.3rem 0 1.65rem;max-width:43ch;color:#e3e7df;font-size:clamp(.98rem,1.5vw,1.12rem)}
+    .cta{display:inline-flex;align-items:center;gap:.75rem;padding:.8rem 1.05rem;background:var(--accent);color:var(--ink);font-weight:850;text-decoration:none} .cta:hover{background:#fff}
+    .hero-photo{position:relative;min-width:0;background:#333c37;overflow:hidden} .hero-photo img{width:100%;height:100%;position:absolute;object-fit:cover;object-position:center 42%}
+    .catalog-intro{padding-top:clamp(2.8rem,6vw,5rem)} .catalog-intro h2,.market h2{font-size:clamp(2rem,4vw,3.8rem);line-height:1;letter-spacing:-.054em} .catalog-intro p{margin-top:.75rem;color:var(--muted);max-width:66ch}
+    .jump{display:flex;flex-wrap:wrap;gap:.45rem;margin:1.2rem 0 0}.jump a{border:1px solid #b9c1b8;padding:.45rem .68rem;font-size:.86rem;font-weight:680;text-decoration:none}.jump a:hover{background:var(--accent);border-color:#697422}
+    .range{padding-top:clamp(2.1rem,5vw,4.1rem)} .range h2{font-size:clamp(1.48rem,3vw,2.4rem);line-height:1.08;letter-spacing:-.038em;margin-bottom:.8rem}
+    .products{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(.6rem,1.4vw,1.1rem)}
+    .product{display:flex;flex-direction:column;height:100%;background:var(--white);border:1px solid var(--line);text-decoration:none}.product:hover{border-color:var(--ink)}
+    .product img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#f8f8f4;border-bottom:1px solid var(--line)}
+    .product-info{display:flex;flex-direction:column;flex:1;padding:clamp(.65rem,1.7vw,1.05rem);gap:.35rem} .product-info h3{font-size:clamp(.95rem,1.4vw,1.14rem);line-height:1.22}.product-info p{color:var(--muted);font-size:.86rem}.source{font-size:.78rem;margin-top:auto;padding-top:.4rem;font-weight:750}.product:hover .source{text-decoration:underline}
+    .market{padding:clamp(2rem,5vw,3.6rem);margin-block:clamp(2.7rem,6vw,5.5rem);background:#e5e9dd}.market p{margin:.8rem 0;color:var(--muted)} .market-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;list-style:none;margin:1.2rem 0 0;padding:0}.market-list li{padding:1rem;background:var(--white);border:1px solid var(--line)}.market-list a{display:inline-block;margin:.35rem .65rem 0 0;font-weight:700}
+    footer{padding:1.4rem 0;background:var(--ink);color:var(--white);font-size:.87rem;font-weight:700;letter-spacing:.04em}
+    @media(max-width:850px){.hero-inner{min-height:25rem}.products{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    @media(max-width:620px){.wrap{width:calc(100% - 2rem)} .head-inner{min-height:4.2rem}.head-nav{font-size:.8rem}.brand{font-size:.85rem}.hero-inner{display:flex;flex-direction:column}.hero-copy{padding:2.7rem 0 2rem}.hero h1{max-width:12ch}.hero-photo{min-height:17rem;aspect-ratio:4/3}.products{grid-template-columns:repeat(2,minmax(0,1fr))}.market-list{grid-template-columns:1fr}}
+  </style>
 </head>
-<body style="background:#111827;color:white;text-align:center;padding:80px 20px;font-family:Arial">
-<h1>AVIATOR WORKWEAR</h1>
-<p>Професионално работно облекло</p>
-<p>Очаквайте скоро!</p>
+<body>
+  <a class="skip" href="#content">Към съдържанието</a>
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="brand" href="/" aria-label="Aviator Workwear България, начало"><span class="brand-mark" aria-hidden="true">A</span><span>AVIATOR WORKWEAR<small>БЪЛГАРИЯ</small></span></a>
+      <nav class="head-nav" aria-label="Основна навигация"><a href="#catalog">Каталог</a><a href="#stores">Магазини</a></nav>
+    </div>
+  </header>
+  <main id="content">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <h1 id="page-title">Работно облекло за всяка смяна</h1>
+          <p>Открийте сигнални якета, работни панталони, защитни обувки и медицински комплекти от каталозите на Aviator Workwear.</p>
+          <a class="cta" href="#catalog">Разгледайте каталога <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-photo"><img src="https://aviatorworkwear.com/cdn/shop/files/IMG_3192_83229881-d594-4635-93ea-e24014371d52.jpg?v=1792934441&amp;width=960" width="960" height="960" fetchpriority="high" alt="Работник с оранжево сигнално яке и работен панталон"></div>
+      </div>
+    </section>
+    <div class="wrap">
+      <section id="catalog" class="catalog-intro" aria-labelledby="catalog-title">
+        <h2 id="catalog-title">Каталог по категории</h2>
+        <p>Изберете модел, за да видите размерите, цената и условията за доставка в съответния магазин.</p>
+        <nav class="jump" aria-label="Категории">
+          <a href="#hi-vis">Якета и Hi-Vis</a>
+          <a href="#trousers">Работни панталони</a>
+          <a href="#footwear">Защитни обувки</a>
+          <a href="#healthcare">Медицинско облекло</a>
+          <a href="#kids">Детско Hi-Vis</a>
+          <a href="#accessories">Спорт и аксесоари</a>
+        </nav>
+      </section>
+      <section id="hi-vis" class="range" aria-labelledby="hi-vis-title">
+        <h2 id="hi-vis-title">Якета и Hi-Vis</h2>
+        <ul class="products">
+          <li><a class="product" href="https://aviatorworkwear.com/products/high-vis-softshell-jacket-orange-navy"><img src="https://cdn.shopify.com/s/files/1/0573/7938/9592/files/IMG_3191_438b3a73-2dea-4bbd-8b48-4e65f96fdd0b.jpg?v=1791454597&amp;width=480" alt="Сигнално софтшел яке AV-40 — Оранжево и тъмносиньо" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Сигнално софтшел яке AV-40</h3><p>Оранжево и тъмносиньо</p><span class="source">aviatorworkwear.com <span aria-hidden="true">↗</span></span></div></a></li>
+          <li><a class="product" href="https://aviatorworkwear.com/products/high-vis-softshell-waterproof-jacket-removable-hood"><img src="https://cdn.shopify.com/s/files/1/0573/7938/9592/files/IMG_3191.jpg?v=1791367426&amp;width=480" alt="Сигнално яке със сваляща се качулка — Софтшел" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Сигнално яке със сваляща се качулка</h3><p>Софтшел</p><span class="source">aviatorworkwear.com <span aria-hidden="true">↗</span></span></div></a></li>
+          <li><a class="product" href="https://aviatorworkwear.com/products/high-vis-3-pockets-pullover-hoodie-orange-navy"><img src="https://cdn.shopify.com/s/files/1/0573/7938/9592/products/DSC08869.jpg?v=1655889313&amp;width=480" alt="Сигнален суитшърт с 4 джоба — Оранжево и тъмносиньо" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Сигнален суитшърт с 4 джоба</h3><p>Оранжево и тъмносиньо</p><span class="source">aviatorworkwear.com <span aria-hidden="true">↗</span></span></div></a></li>
+          <li><a class="product" href="https://aviatorworkwear.com/products/high-vis-t-shirt-orange-navy"><img src="https://cdn.shopify.com/s/files/1/0573/7938/9592/products/aviator-london-s-orange-navy-iso-20471-class-2-polo-shirt-orange-navy-28988033368130.jpg?v=1655489884&amp;width=480" alt="Сигнална поло тениска — Оранжево и тъмносиньо" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Сигнална поло тениска</h3><p>Оранжево и тъмносиньо</p><span class="source">aviatorworkwear.com <span aria-hidden="true">↗</span></span></div></a></li>
+          <li><a class="product" href="https://aviatorworkwear.ie/products/en-iso-20471-class-2-hi-vis-t-shirt-orange-navy"><img src="https://cdn.shopify.com/s/files/1/0923/8609/9544/files/WhatsApp_Image_2026-06-16_at_18.38.04.jpg?v=1781631976&amp;width=480" alt="Сигнална тениска Hi-Vis — Оранжево и тъмносиньо" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Сигнална тениска Hi-Vis</h3><p>Оранжево и тъмносиньо</p><span class="source">aviatorworkwear.ie <span aria-hidden="true">↗</span></span></div></a></li>
+          <li><a class="product" href="https://aviatorworkwear.ie/products/workwear-pullover-hoodie-kangaroo-pocket-yellow-navy"><img src="https://cdn.shopify.com/s/files/1/0923/8609/9544/files/AV-WW-002-001.webp?v=1787137909&amp;width=480" alt="Сигнален суитшърт с кенгуру джоб — Жълто и тъмносиньо" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Сигнален суитшърт с кенгуру джоб</h3><p>Жълто и тъмносиньо</p><span class="source">aviatorworkwear.ie <span aria-hidden="true">↗</span></span></div></a></li>
+        </ul>
+      </section>
+      <section id="trousers" class="range" aria-labelledby="trousers-title">
+        <h2 id="trousers-title">Работни панталони</h2>
+        <ul class="products">
+          <li><a class="product" href="https://aviatorworkwear.ie/products/mens-waterproof-softshell-cargo-workwear-trousers-removeable-pockets"><img src="https://cdn.shopify.com/s/files/1/0923/8609/9544/files/WhatsAppImage2025-12-17at4.10.50PM_3.jpg?v=1766229881&amp;width=480" alt="Софтшел карго панталон — AV-WW-062 · Свалящи се джобове" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Софтшел карго панталон</h3><p>AV-WW-062 · Свалящи се джобове</p><span class="source">aviatorworkwear.ie <span aria-hidden="true">↗</span></span></div></a></li>
+          <li><a class="product" href="https://aviatorworkwear.ie/products/tactical-cargo-work-trousers-id-card-holder-av-st-002"><img src="https://cdn.shopify.com/s/files/1/0923/8609/9544/files/002-9_3572df80-dae8-4d3e-bb51-98d6b2154e49.webp?v=1779461982&amp;width=480" alt="Тактически карго панталон — AV-ST-002 · Държач за идентификационна карта" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Тактически карго панталон</h3><p>AV-ST-002 · Държач за идентификационна карта</p><span class="source">aviatorworkwear.ie <span aria-hidden="true">↗</span></span></div></a></li>
+          <li><a class="product" href="https://aviatorworkwear.ie/products/tactical-cargo-work-trousers-zip-off-pockets-av-st-001"><img src="https://cdn.shopify.com/s/files/1/0923/8609/9544/files/001-13.webp?v=1779460606&amp;width=480" alt="Карго панталон с отделящи се джобове — AV-ST-001" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Карго панталон с отделящи се джобове</h3><p>AV-ST-001</p><span class="source">aviatorworkwear.ie <span aria-hidden="true">↗</span></span></div></a></li>
+          <li><a class="product" href="https://aviatorworkwear.ie/products/hi-vis-waterproof-softshell-cargo-trousers-orange"><img src="https://cdn.shopify.com/s/files/1/0923/8609/9544/files/WhatsApp_Image_2024-04-22_at_10.28.27_d81f15fd.jpg?v=1766474056&amp;width=480" alt="Сигнален софтшел карго панталон — AV-HV-059 · Оранжево" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Сигнален софтшел карго панталон</h3><p>AV-HV-059 · Оранжево</p><span class="source">aviatorworkwear.ie <span aria-hidden="true">↗</span></span></div></a></li>
+          <li><a class="product" href="https://aviatorworkwear.ie/products/tactical-cargo-work-shorts-black"><img src="https://cdn.shopify.com/s/files/1/0923/8609/9544/files/AVIA-2374.jpg?v=1751816429&amp;width=480" alt="Къс тактически карго панталон — Черно" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Къс тактически карго панталон</h3><p>Черно</p><span class="source">aviatorworkwear.ie <span aria-hidden="true">↗</span></span></div></a></li>
+        </ul>
+      </section>
+      <section id="footwear" class="range" aria-labelledby="footwear-title">
+        <h2 id="footwear-title">Защитни обувки</h2>
+        <ul class="products">
+          <li><a class="product" href="https://aviatorworkwear.com/products/mens-composite-toe-work-boots-av1424-1524"><img src="https://cdn.shopify.com/s/files/1/0573/7938/9592/files/ChatGPTImageSep27_2026_03_59_25PM.png?v=1792940476&amp;width=480" alt="Работни обувки с композитно бомбе — AV1424–1524" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Работни обувки с композитно бомбе</h3><p>AV1424–1524</p><span class="source">aviatorworkwear.com <span aria-hidden="true">↗</span></span></div></a></li>
+          <li><a class="product" href="https://aviatorworkwear.ie/products/mens-steel-toe-chelsea-safety-boots-slip-on-elastic-panels-av-1124"><img src="https://cdn.shopify.com/s/files/1/0923/8609/9544/files/AI_image_ad_for_Men_s_Steel_Toe_Chelsea_Safety_Boots_Slip-On_Elastic_Panels___AV-1124.png?v=1782916360&amp;width=480" alt="Работни боти Chelsea със стоманено бомбе — AV-1124" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Работни боти Chelsea със стоманено бомбе</h3><p>AV-1124</p><span class="source">aviatorworkwear.ie <span aria-hidden="true">↗</span></span></div></a></li>
+          <li><a class="product" href="https://aviatorworkwear.ie/products/mens-steel-toe-safety-work-boots-lace-up-padded-collar-av-1324"><img src="https://cdn.shopify.com/s/files/1/0923/8609/9544/files/1324.webp?v=1782919500&amp;width=480" alt="Работни боти със стоманено бомбе — AV-1324 · С връзки" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Работни боти със стоманено бомбе</h3><p>AV-1324 · С връзки</p><span class="source">aviatorworkwear.ie <span aria-hidden="true">↗</span></span></div></a></li>
+          <li><a class="product" href="https://aviatorworkwear.ie/products/mens-safety-shoes-steel-toe-puncture-proof-av-0624"><img src="https://cdn.shopify.com/s/files/1/0923/8609/9544/files/MensSteeltoeSafetyworkshoeAV-624-01.jpg?v=1781707976&amp;width=480" alt="Защитни обувки със стоманено бомбе — AV-0624" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Защитни обувки със стоманено бомбе</h3><p>AV-0624</p><span class="source">aviatorworkwear.ie <span aria-hidden="true">↗</span></span></div></a></li>
+        </ul>
+      </section>
+      <section id="healthcare" class="range" aria-labelledby="healthcare-title">
+        <h2 id="healthcare-title">Медицинско облекло</h2>
+        <ul class="products">
+          <li><a class="product" href="https://aviatorworkwear.ie/products/healthcare-scrub-set-scrub-blue"><img src="https://cdn.shopify.com/s/files/1/0923/8609/9544/files/ChatGPTImageDec27_2025_11_38_25AM.png?v=1766817678&amp;width=480" alt="Двулицев медицински комплект — Синьо" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Двулицев медицински комплект</h3><p>Синьо</p><span class="source">aviatorworkwear.ie <span aria-hidden="true">↗</span></span></div></a></li>
+          <li><a class="product" href="https://aviatorworkwear.ie/products/healthcare-scrub-set-navy-blue"><img src="https://cdn.shopify.com/s/files/1/0923/8609/9544/files/ChatGPTImageDec27_2025_11_22_49AM.png?v=1766816702&amp;width=480" alt="Двулицев медицински комплект — Тъмносиньо" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Двулицев медицински комплект</h3><p>Тъмносиньо</p><span class="source">aviatorworkwear.ie <span aria-hidden="true">↗</span></span></div></a></li>
+          <li><a class="product" href="https://aviatorworkwear.ie/products/healthcare-scrub-set-burgundy"><img src="https://cdn.shopify.com/s/files/1/0923/8609/9544/files/ChatGPTImageDec25_2025_11_08_45AM.png?v=1766646713&amp;width=480" alt="Двулицев медицински комплект — Бордо" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Двулицев медицински комплект</h3><p>Бордо</p><span class="source">aviatorworkwear.ie <span aria-hidden="true">↗</span></span></div></a></li>
+          <li><a class="product" href="https://aviatorworkwear.ie/products/healthcare-scrub-set-green"><img src="https://cdn.shopify.com/s/files/1/0923/8609/9544/files/LSF_product_Images_4_46b922fc-c449-4f23-beb0-d375ca8a6427.jpg?v=1766508131&amp;width=480" alt="Двулицев медицински комплект — Зелено" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Двулицев медицински комплект</h3><p>Зелено</p><span class="source">aviatorworkwear.ie <span aria-hidden="true">↗</span></span></div></a></li>
+        </ul>
+      </section>
+      <section id="kids" class="range" aria-labelledby="kids-title">
+        <h2 id="kids-title">Детско Hi-Vis</h2>
+        <ul class="products">
+          <li><a class="product" href="https://aviatorworkwear.com/products/high-vis-kids-pullover-hoodie-orange-navy-1"><img src="https://cdn.shopify.com/s/files/1/0573/7938/9592/products/DSC07356.jpg?v=1672934513&amp;width=480" alt="Детски сигнален суитшърт — Оранжево и тъмносиньо" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Детски сигнален суитшърт</h3><p>Оранжево и тъмносиньо</p><span class="source">aviatorworkwear.com <span aria-hidden="true">↗</span></span></div></a></li>
+          <li><a class="product" href="https://aviatorworkwear.com/products/kids-hi-viz-vest-childrens-high-vis-jacket-visibility-waistcoat-top-safe-hoodie-orange-navy"><img src="https://cdn.shopify.com/s/files/1/0573/7938/9592/products/AVI-84233.jpg?v=1681635476&amp;width=480" alt="Детска сигнална жилетка — Оранжево и тъмносиньо" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Детска сигнална жилетка</h3><p>Оранжево и тъмносиньо</p><span class="source">aviatorworkwear.com <span aria-hidden="true">↗</span></span></div></a></li>
+        </ul>
+      </section>
+      <section id="accessories" class="range" aria-labelledby="accessories-title">
+        <h2 id="accessories-title">Спорт и аксесоари</h2>
+        <ul class="products">
+          <li><a class="product" href="https://aviatorworkwear.com/products/mens-heavy-duty-work-socks-2"><img src="https://cdn.shopify.com/s/files/1/0573/7938/9592/products/2AJ2735_593fbba7-d541-4550-a03b-921e328593b0.jpg?v=1676996456&amp;width=480" alt="Подсилени работни чорапи" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Подсилени работни чорапи</h3><span class="source">aviatorworkwear.com <span aria-hidden="true">↗</span></span></div></a></li>
+          <li><a class="product" href="https://aviatorworkwear.com/products/aviator-london-premium-style-tracksuits-av-007"><img src="https://cdn.shopify.com/s/files/1/0573/7938/9592/files/WhatsAppImage2026-10-30at14.55.41_3.jpg?v=1795009754&amp;width=480" alt="Спортен комплект Aviator London — AV-007" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Спортен комплект Aviator London</h3><p>AV-007</p><span class="source">aviatorworkwear.com <span aria-hidden="true">↗</span></span></div></a></li>
+          <li><a class="product" href="https://aviatorworkwear.ie/products/heavy-duty-nylon-belt-with-zinc-alloy-buckle-rust-proof"><img src="https://cdn.shopify.com/s/files/1/0923/8609/9544/files/WhatsAppImage2026-05-29at18.23.31.jpg?v=1780075753&amp;width=480" alt="Найлонов работен колан — Катарама от цинкова сплав" width="480" height="480" loading="lazy" decoding="async"><div class="product-info"><h3>Найлонов работен колан</h3><p>Катарама от цинкова сплав</p><span class="source">aviatorworkwear.ie <span aria-hidden="true">↗</span></span></div></a></li>
+        </ul>
+      </section>
+      <section id="stores" class="market" aria-labelledby="stores-title">
+        <h2 id="stores-title">Магазини и контакти</h2>
+        <p>За повече модели и въпроси относно поръчки посетете съответния магазин.</p>
+        <ul class="market-list">
+          <li><strong>aviatorworkwear.com</strong><br><a href="https://aviatorworkwear.com/collections/all">Пълен каталог</a><a href="https://aviatorworkwear.com/pages/contact-us">Контакт</a></li>
+          <li><strong>aviatorworkwear.ie</strong><br><a href="https://aviatorworkwear.ie/collections/all">Пълен каталог</a><a href="https://aviatorworkwear.ie/pages/contact-us">Контакт</a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+  <footer><div class="wrap">AVIATOR WORKWEAR БЪЛГАРИЯ</div></footer>
 </body>
 </html>
