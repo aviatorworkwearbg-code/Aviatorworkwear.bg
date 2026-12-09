@@ -8,44 +8,50 @@
   <meta name="theme-color" content="#171c1b">
   <title>Aviator Workwear България | Работно облекло и обувки</title>
   <style>
-    :root{color-scheme:light;--ink:#171c1b;--muted:#4e5652;--paper:#f4f3ec;--white:#fff;--line:#dbded6;--accent:#eeff62;--max:1260px;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;scroll-padding-top:1rem}
-    *,*::before,*::after{box-sizing:border-box}
-    body{margin:0;background:var(--paper);color:var(--ink);line-height:1.55}
-    a{color:inherit} img{max-width:100%;display:block} a:focus-visible{outline:3px solid #3475ff;outline-offset:4px}
-    h1,h2,h3,p{margin:0} .wrap{width:min(calc(100% - 3rem),var(--max));margin-inline:auto}
-    .skip{position:absolute;left:1rem;top:1rem;z-index:2;background:var(--accent);color:var(--ink);padding:.6rem 1rem;transform:translateY(-200%)} .skip:focus{transform:none}
-    .site-head{background:var(--ink);color:var(--white);border-bottom:1px solid #454c48}
-    .head-inner{min-height:4.7rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
-    .brand{display:inline-flex;align-items:center;gap:.7rem;text-decoration:none;font-weight:900;letter-spacing:.065em;line-height:1.05}
-    .brand-mark{display:grid;place-items:center;background:var(--accent);color:var(--ink);width:2.1rem;height:2.1rem;font-weight:950;font-style:italic;letter-spacing:0}
-    .brand small{display:block;color:#cad0c8;font-size:.61rem;letter-spacing:.17em;margin-top:.3rem}
-    .head-nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:clamp(.65rem,3vw,2rem);font-size:.9rem;font-weight:700} .head-nav a{text-decoration:none} .head-nav a:hover{text-decoration:underline}
-    .hero{background:var(--ink);color:var(--white)}
-    .hero-inner{display:grid;grid-template-columns:1.02fr .98fr;align-items:stretch;min-height:32rem}
-    .hero-copy{align-self:center;padding:clamp(2rem,7vw,6rem) clamp(1.3rem,5vw,5rem) clamp(2.5rem,7vw,6rem) 0}
-    .hero h1{font-size:clamp(2.5rem,5.75vw,5.7rem);font-weight:900;line-height:.98;letter-spacing:-.063em;max-width:10ch;text-wrap:balance}
-    .hero p{margin:1.3rem 0 1.65rem;max-width:43ch;color:#e3e7df;font-size:clamp(.98rem,1.5vw,1.12rem)}
-    .cta{display:inline-flex;align-items:center;gap:.75rem;padding:.8rem 1.05rem;background:var(--accent);color:var(--ink);font-weight:850;text-decoration:none} .cta:hover{background:#fff}
-    .hero-photo{position:relative;min-width:0;background:#333c37;overflow:hidden} .hero-photo img{width:100%;height:100%;position:absolute;object-fit:cover;object-position:center 42%}
-    .catalog-intro{padding-top:clamp(2.8rem,6vw,5rem)} .catalog-intro h2,.market h2{font-size:clamp(2rem,4vw,3.8rem);line-height:1;letter-spacing:-.054em} .catalog-intro p{margin-top:.75rem;color:var(--muted);max-width:66ch}
-    .jump{display:flex;flex-wrap:wrap;gap:.45rem;margin:1.2rem 0 0}.jump a{border:1px solid #b9c1b8;padding:.45rem .68rem;font-size:.86rem;font-weight:680;text-decoration:none}.jump a:hover{background:var(--accent);border-color:#697422}
-    .range{padding-top:clamp(2.1rem,5vw,4.1rem)} .range h2{font-size:clamp(1.48rem,3vw,2.4rem);line-height:1.08;letter-spacing:-.038em;margin-bottom:.8rem}
-    .products{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(.6rem,1.4vw,1.1rem)}
-    .product{display:flex;flex-direction:column;height:100%;background:var(--white);border:1px solid var(--line);text-decoration:none}.product:hover{border-color:var(--ink)}
-    .product img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#f8f8f4;border-bottom:1px solid var(--line)}
-    .product-info{display:flex;flex-direction:column;flex:1;padding:clamp(.65rem,1.7vw,1.05rem);gap:.35rem} .product-info h3{font-size:clamp(.95rem,1.4vw,1.14rem);line-height:1.22}.product-info p{color:var(--muted);font-size:.86rem}.source{font-size:.78rem;margin-top:auto;padding-top:.4rem;font-weight:750}.product:hover .source{text-decoration:underline}
-    .market{padding:clamp(2rem,5vw,3.6rem);margin-block:clamp(2.7rem,6vw,5.5rem);background:#e5e9dd}.market p{margin:.8rem 0;color:var(--muted)} .market-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;list-style:none;margin:1.2rem 0 0;padding:0}.market-list li{padding:1rem;background:var(--white);border:1px solid var(--line)}.market-list a{display:inline-block;margin:.35rem .65rem 0 0;font-weight:700}
-    footer{padding:1.4rem 0;background:var(--ink);color:var(--white);font-size:.87rem;font-weight:700;letter-spacing:.04em}
-    @media(max-width:850px){.hero-inner{min-height:25rem}.products{grid-template-columns:repeat(3,minmax(0,1fr))}}
-    @media(max-width:620px){.wrap{width:calc(100% - 2rem)} .head-inner{min-height:4.2rem}.head-nav{font-size:.8rem}.brand{font-size:.85rem}.hero-inner{display:flex;flex-direction:column}.hero-copy{padding:2.7rem 0 2rem}.hero h1{max-width:12ch}.hero-photo{min-height:17rem;aspect-ratio:4/3}.products{grid-template-columns:repeat(2,minmax(0,1fr))}.market-list{grid-template-columns:1fr}}
+    :root{color-scheme:light;--ink:#212121;--muted:#555552;--paper:#f5f4f1;--line:#deddd8;--accent:#f58a45;--gold:#ffda62;--max:1340px;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;scroll-padding-top:1rem}
+    *,*::before,*::after{box-sizing:border-box} body{margin:0;background:#fff;color:var(--ink);line-height:1.55} a{color:inherit} img{max-width:100%;display:block} h1,h2,h3,p{margin:0} [hidden]{display:none!important}
+    a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #3475ff;outline-offset:3px} .wrap{width:min(calc(100% - 3rem),var(--max));margin-inline:auto}
+    .skip{position:absolute;left:1rem;top:1rem;z-index:2;background:var(--gold);color:var(--ink);padding:.6rem 1rem;transform:translateY(-200%)} .skip:focus{transform:none}
+    .site-head{background:#222;color:#fff}.head-inner{min-height:8.1rem;display:grid;grid-template-columns:1fr minmax(13rem,27rem) auto;align-items:center;gap:clamp(1rem,3vw,2.4rem)}
+    .brand{width:9.4rem;padding:.28rem 0;text-decoration:none}.brand img{width:100%;height:auto}.brand small{display:block;color:var(--gold);font-size:.64rem;letter-spacing:.21em;text-align:center;font-weight:800}
+    .search{display:flex;align-items:center;background:#fff;color:var(--ink);border-radius:1.5rem;padding:.22rem .34rem .22rem .9rem;gap:.2rem}.search input{width:100%;min-width:0;padding:.48rem .2rem;border:0;background:transparent;color:inherit;font:inherit}.search button{flex:none;padding:.46rem .8rem;border:0;border-radius:1.1rem;background:#efefeb;color:var(--ink);font:inherit;font-weight:750;cursor:pointer}.search button:hover{background:var(--gold)}
+    .market-link{font-size:.88rem;font-weight:700;text-decoration:none}.market-link:hover,.head-nav a:hover{text-decoration:underline;color:var(--gold)}
+    .nav-strip{border-top:1px solid #414141}.head-nav{display:flex;justify-content:space-between;align-items:center;gap:.85rem 1.15rem;min-height:3.3rem;flex-wrap:wrap;padding-block:.55rem;font-size:.86rem;font-weight:690}.head-nav a{text-decoration:none}.head-nav a:first-child{color:var(--gold)}
+    .hero{background:#202020;color:#fff}.hero-inner{display:grid;grid-template-columns:1fr 1fr;width:min(100%,1600px);margin-inline:auto;min-height:clamp(25rem,45vw,38rem)}
+    .hero-copy{align-self:center;padding:clamp(2rem,6vw,5.75rem) clamp(1.6rem,6vw,5.75rem)}
+    .hero h1{font-family:"Arial Narrow","Roboto Condensed",Impact,system-ui,sans-serif;font-size:clamp(2.25rem,5.4vw,5rem);text-transform:uppercase;font-weight:920;line-height:.96;letter-spacing:-.04em;max-width:12ch}
+    .hero p{margin:1.28rem 0 1.6rem;max-width:42ch;color:#e5e5e2;font-size:clamp(.98rem,1.5vw,1.12rem)}.cta{display:inline-flex;align-items:center;gap:.75rem;padding:.82rem 1.12rem;background:var(--accent);border-radius:.23rem;color:#211a15;font-weight:850;text-decoration:none}.cta:hover{background:var(--gold)}
+    .hero-photo{position:relative;min-width:0;background:#fff;overflow:hidden}.hero-photo img{width:100%;height:100%;position:absolute;object-fit:contain;object-position:center top}
+    .catalog-intro{padding-top:clamp(2.6rem,5vw,4.35rem)} .catalog-intro h2,.market h2{font-size:clamp(1.85rem,3.8vw,3.4rem);line-height:1;letter-spacing:-.035em;text-transform:uppercase}.catalog-intro p{margin-top:.8rem;color:var(--muted);max-width:66ch}
+    .range-tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.8rem;list-style:none;padding:0;margin:1.3rem 0 0}.range-tiles a{display:flex;flex-direction:column;height:100%;text-decoration:none;background:#242424;color:#fff}.range-tiles a:hover{background:#3a3129}.range-tiles img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center 35%;background:var(--paper)}.range-tiles a>span{display:flex;justify-content:space-between;gap:.4rem;padding:.62rem .7rem;font-size:.84rem;font-weight:730}.range-tiles a>span>span{color:var(--gold)}
+    .search-result{margin-top:1.15rem;display:flex;align-items:center;gap:1rem}.search-result p{margin:0}.search-result button{font:inherit;font-weight:700;border:1px solid var(--line);background:#fff;padding:.35rem .65rem;cursor:pointer}
+    .range{padding-top:clamp(2.1rem,4vw,3.7rem)}.range h2{font-size:clamp(1.42rem,3vw,2.25rem);line-height:1.1;letter-spacing:-.022em;margin-bottom:.9rem}
+    .products{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(.6rem,1.4vw,1.1rem)}.product{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid var(--line);text-decoration:none}.product:hover{border-color:var(--ink)}.product img{width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#f8f8f5;border-bottom:1px solid var(--line)}
+    .product-info{display:flex;flex-direction:column;flex:1;padding:clamp(.68rem,1.5vw,1rem);gap:.32rem}.product-info h3{font-size:clamp(.95rem,1.4vw,1.12rem);line-height:1.24}.product-info p{color:var(--muted);font-size:.87rem}.source{font-size:.78rem;margin-top:auto;padding-top:.4rem;font-weight:750}.product:hover .source{text-decoration:underline}
+    .market{padding:clamp(1.4rem,4vw,3.4rem);margin-block:clamp(2.7rem,6vw,5rem);background:var(--paper)}.market p{margin:.8rem 0;color:var(--muted)}.market-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;list-style:none;margin:1.2rem 0 0;padding:0}.market-list li{padding:1rem;background:#fff;border:1px solid var(--line)}.market-list a{display:inline-block;margin:.35rem .65rem 0 0;font-weight:700}
+    footer{padding:1.45rem 0;background:#222;color:#fff;font-size:.86rem;font-weight:700;letter-spacing:.04em}
+    @media(max-width:940px){.hero-inner{min-height:25rem}.products{grid-template-columns:repeat(3,minmax(0,1fr))}.range-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.head-nav{justify-content:flex-start}}
+    @media(max-width:650px){.wrap{width:calc(100% - 1.7rem)}.head-inner{min-height:auto;grid-template-columns:1fr auto;gap:.5rem 1rem;padding:.45rem 0 .65rem}.brand{width:6.25rem}.brand small{font-size:.54rem}.search{grid-column:1/-1;grid-row:2}.market-link{grid-column:2;grid-row:1}.head-nav{justify-content:flex-start;gap:.35rem .9rem;font-size:.78rem}.hero-inner{width:100%;display:flex;flex-direction:column}.hero-copy{padding:2.5rem 1.1rem 2rem}.hero h1{max-width:14ch}.hero-photo{min-height:15rem;aspect-ratio:4/3}.products,.range-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.market-list{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
   <a class="skip" href="#content">Към съдържанието</a>
   <header class="site-head">
     <div class="wrap head-inner">
-      <a class="brand" href="/" aria-label="Aviator Workwear България, начало"><span class="brand-mark" aria-hidden="true">A</span><span>AVIATOR WORKWEAR<small>БЪЛГАРИЯ</small></span></a>
-      <nav class="head-nav" aria-label="Основна навигация"><a href="#catalog">Каталог</a><a href="#stores">Магазини</a></nav>
+      <a class="brand" href="/" aria-label="Aviator Workwear България, начало"><img src="https://aviatorworkwear.com/cdn/shop/files/WhatsApp_Image_2026-03-18_at_15.46.07.png?v=1793109454&amp;width=300" width="300" height="234" alt="Aviator Workwear"><small>БЪЛГАРИЯ</small></a>
+      <form class="search" role="search" id="product-search" action="#catalog">
+        <input id="search-term" type="search" aria-label="Търсене в каталога" placeholder="Търсете модел или категория">
+        <button type="submit">Търси</button>
+      </form>
+      <a class="market-link" href="#stores">Магазини</a>
+    </div>
+    <div class="nav-strip">
+      <nav class="wrap head-nav" aria-label="Основна навигация"><a href="#catalog">Каталог</a><a href="#hi-vis">Якета и Hi-Vis</a>
+          <a href="#trousers">Работни панталони</a>
+          <a href="#footwear">Защитни обувки</a>
+          <a href="#healthcare">Медицинско облекло</a>
+          <a href="#kids">Детско Hi-Vis</a>
+          <a href="#accessories">Спорт и аксесоари</a></nav>
     </div>
   </header>
   <main id="content">
@@ -60,17 +66,18 @@
       </div>
     </section>
     <div class="wrap">
-      <section id="catalog" class="catalog-intro" aria-labelledby="catalog-title">
+      <section id="catalog" tabindex="-1" class="catalog-intro" aria-labelledby="catalog-title">
         <h2 id="catalog-title">Каталог по категории</h2>
         <p>Изберете модел, за да видите размерите, цената и условията за доставка в съответния магазин.</p>
-        <nav class="jump" aria-label="Категории">
-          <a href="#hi-vis">Якета и Hi-Vis</a>
-          <a href="#trousers">Работни панталони</a>
-          <a href="#footwear">Защитни обувки</a>
-          <a href="#healthcare">Медицинско облекло</a>
-          <a href="#kids">Детско Hi-Vis</a>
-          <a href="#accessories">Спорт и аксесоари</a>
-        </nav>
+        <div id="search-result" class="search-result" hidden><p id="search-result-text" role="status"></p><button id="search-clear" type="button">Изчисти</button></div>
+        <ul class="range-tiles" aria-label="Категории">
+            <li><a href="#hi-vis"><img src="https://aviatorworkwear.com/cdn/shop/files/IMG_3192_83229881-d594-4635-93ea-e24014371d52.jpg?v=1792934441&amp;width=420" width="420" height="320" loading="lazy" decoding="async" alt=""><span>Якета и Hi-Vis <span aria-hidden="true">↗</span></span></a></li>
+            <li><a href="#trousers"><img src="https://aviatorworkwear.com/cdn/shop/files/JOSH_2_SHOOT_-_20.04.263444.jpg?v=1792931377&amp;width=420" width="420" height="320" loading="lazy" decoding="async" alt=""><span>Работни панталони <span aria-hidden="true">↗</span></span></a></li>
+            <li><a href="#footwear"><img src="https://aviatorworkwear.com/cdn/shop/files/WhatsAppImage2026-05-09at07.19.29_4.jpg?v=1782316510&amp;width=420" width="420" height="320" loading="lazy" decoding="async" alt=""><span>Защитни обувки <span aria-hidden="true">↗</span></span></a></li>
+            <li><a href="#healthcare"><img src="https://cdn.shopify.com/s/files/1/0923/8609/9544/files/ChatGPTImageDec27_2025_11_38_25AM.png?v=1766817678&amp;width=420" width="420" height="320" loading="lazy" decoding="async" alt=""><span>Медицинско облекло <span aria-hidden="true">↗</span></span></a></li>
+            <li><a href="#kids"><img src="https://cdn.shopify.com/s/files/1/0573/7938/9592/products/DSC07356.jpg?v=1672934513&amp;width=420" width="420" height="320" loading="lazy" decoding="async" alt=""><span>Детско Hi-Vis <span aria-hidden="true">↗</span></span></a></li>
+            <li><a href="#accessories"><img src="https://aviatorworkwear.com/cdn/shop/files/WhatsAppImage2026-10-30at14.55.41_3.jpg?v=1795009754&amp;width=420" width="420" height="320" loading="lazy" decoding="async" alt=""><span>Спорт и аксесоари <span aria-hidden="true">↗</span></span></a></li>
+        </ul>
       </section>
       <section id="hi-vis" class="range" aria-labelledby="hi-vis-title">
         <h2 id="hi-vis-title">Якета и Hi-Vis</h2>
@@ -137,5 +144,56 @@
     </div>
   </main>
   <footer><div class="wrap">AVIATOR WORKWEAR БЪЛГАРИЯ</div></footer>
+  <script>
+    const searchForm = document.querySelector('#product-search');
+    const searchInput = document.querySelector('#search-term');
+    const result = document.querySelector('#search-result');
+    const resultText = document.querySelector('#search-result-text');
+    const clearSearch = document.querySelector('#search-clear');
+    const ranges = Array.from(document.querySelectorAll('.range'));
+    const catalog = document.querySelector('#catalog');
+    const normalize = value => value.toLocaleLowerCase('bg').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+
+    function updateResults() {
+      const query = normalize(searchInput.value);
+      const words = query ? query.split(/\s+/) : [];
+      let count = 0;
+      for (const range of ranges) {
+        let visible = 0;
+        const category = range.querySelector('h2').textContent;
+        for (const tile of range.querySelectorAll('.products > li')) {
+          const link = tile.querySelector('.product');
+          const content = normalize(category + ' ' + tile.textContent + ' ' + link.pathname);
+          tile.hidden = !words.every(word => content.includes(word));
+          if (!tile.hidden) visible++;
+        }
+        range.hidden = visible === 0;
+        count += visible;
+      }
+      result.hidden = !query;
+      resultText.textContent = count ? 'Намерени модели: ' + count : 'Няма намерени модели.';
+    }
+
+    searchForm.addEventListener('submit', event => {
+      event.preventDefault();
+      updateResults();
+      catalog.scrollIntoView();
+      catalog.focus({preventScroll: true});
+    });
+    searchInput.addEventListener('input', updateResults);
+    clearSearch.addEventListener('click', () => {
+      searchInput.value = '';
+      updateResults();
+      searchInput.focus();
+    });
+    for (const link of document.querySelectorAll('.range-tiles a, .head-nav a')) {
+      link.addEventListener('click', () => {
+        if (searchInput.value) {
+          searchInput.value = '';
+          updateResults();
+        }
+      });
+    }
+  </script>
 </body>
 </html>
